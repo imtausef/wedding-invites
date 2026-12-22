@@ -270,6 +270,16 @@
     }
 
     /* ---------------- SECTIONS ---------------- */
+section.sec.secFam:before {
+    background-image: url(assets/roses-tl.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    top: -26px;
+    left: -48px;
+    width: 184px;
+    height: 171px;
+}
     .sec {
       padding: 64px 26px;
       text-align: center;
