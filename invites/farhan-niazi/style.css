@@ -282,19 +282,6 @@ section.sec.secFam:before {
     position: absolute;
     content: '';
 }
-section.sec.secCloth:before{
-      background-image: url(assets/roses-tl.webp);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    top: -26px;
-    left: -48px;
-    width: 184px;
-    height: 171px;
-    position: absolute;
-    content: '';
-      z-index: 1;
-}
 .ev:before {
     background-image: url(assets/roses-tl.webp);
     background-size: cover;
@@ -307,6 +294,7 @@ section.sec.secCloth:before{
     position: absolute;
     content: '';
 }
+
 .scratch-reveal:before {
     background-image: url(assets/col-l.webp);
     left: -47px;
@@ -555,7 +543,7 @@ section.sec.secCloth:before{
       margin-top: 26px;
     }
     .ev {
-      background: #fffdf8;
+      background: #edebe5;
       border: 1px solid var(--hairline);
       border-radius: var(--radius);
       padding: 26px 22px 22px;
