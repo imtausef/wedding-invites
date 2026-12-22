@@ -127,7 +127,7 @@
     });
 
     // 6. RSVP Steppers, Radio Dimming & WhatsApp Redirect
-    document.querySelectorAll(".evBlk").forEach((blk) => {
+    /*document.querySelectorAll(".evBlk").forEach((blk) => {
       const cnt = blk.querySelector(".cnt");
       const out = cnt.querySelector("output");
       const hidden = cnt.querySelector("input[type='hidden']");
@@ -166,7 +166,7 @@
 
       document.getElementById("doneTitle").textContent = `Thank you, ${name}`;
       document.getElementById("rsvpBox").classList.add("submitted");
-    });
+    });*/
 
     // 7. Bilingual EN / Urdu Toggle
     const langToggle = document.getElementById("langToggle");
