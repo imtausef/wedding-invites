@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Bilal &amp; Mahrukh — June 12, 2027</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="lang-toggle" id="langToggle" type="button">اردو</button>
+
+  <div class="phone" id="phone">
+
+    <!-- ENTRANCE OVERLAY -->
+    <section class="entrance" id="entrance" aria-label="Open the wedding invitation">
+      <div class="curtain left"></div>
+      <div class="curtain right"></div>
+      <div class="entrance-center">
+        <div class="silk-monogram">B &amp; M</div>
+        <button class="tap" id="tapOpen" type="button" aria-label="Open the invitation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true">
+            <path d="M8.7 21.4h4.6a2.5 2.5 0 0 0 2.5-2.5v-6.3a1.35 1.35 0 0 0-2.7 0v1.9h-.6V7.9a1.35 1.35 0 0 0-2.7 0v6.6h-.6V6.1a1.35 1.35 0 0 0-2.7 0v9.2"></path>
+            <path d="M6.5 15.3v-4.8a1.35 1.35 0 0 0-2.7 0v6.9c0 2.6 1.1 5 3 6.7"></path>
+            <path d="M14.9 4.3c1.1.5 1.9 1.6 1.9 2.9" stroke-opacity=".6"></path>
+            <path d="M17.6 2.6c1.7.9 2.9 2.6 2.9 4.6" stroke-opacity=".4"></path>
+          </svg>
+        </button>
+        <div class="tap-label" data-en="Tap to open" data-ur="دعوت نامہ کھولنے کے لیے دبائیں">Tap to open</div>
+      </div>
+    </section>
+
+    <main class="body" id="bodyMain">
+
+      <!-- HERO WITH BACKGROUND VIDEO -->
+      <section class="hero" id="hero">
+        <video
+          class="hero-vid"
+          id="heroVid"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          disablepictureinpicture
+          src="assets/hero-bg.mp4"
+        >
+          <source src="assets/hero-bg.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <i class="bgArt" aria-hidden="true"></i>
+        <i class="scrim" aria-hidden="true"></i>
+
+        <div class="heroIn">
+          <div class="heroKick" data-ur="ہماری شادی ہو رہی ہے" data-en="We are getting married">We are getting married</div>
+          <h1 class="heroNames">
+            <span data-ur="بلال" data-en="Bilal">Bilal</span>
+            <span class="amp" data-ur="اور" data-en="&amp;">&amp;</span>
+            <span data-ur="ماہ رخ" data-en="Mahrukh">Mahrukh</span>
+          </h1>
+          <div class="heroRule" aria-hidden="true"></div>
+          <div class="heroWhen" data-ur="۱۲ جون ۲۰۲۷" data-en="June 12, 2027">June 12, 2027</div>
+          <div class="heroWhere" data-ur="بنجوسہ جھیل، راولاکوٹ" data-en="Banjosa Lake · Rawalakot">Banjosa Lake · Rawalakot</div>
+        </div>
+      </section>
+
+      <!-- FAMILIES & COUNTDOWN -->
+      <section class="sec secFam">
+        <div class="inner rv">
+          <div class="eyebrow stag" data-ur="اہلِ خانہ کی جانب سے" data-en="Together with their families" style="transition-delay:0s;">Together with their families</div>
+          <div class="bism stag" style="transition-delay:0.08s;">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+          <p class="verse stag"
+             data-ur="اور اُس کی نشانیوں میں سے یہ ہے کہ اُس نے تمہارے لیے تمہی میں سے جوڑے بنائے، تاکہ تم اُن کے پاس سکون پاؤ، اور تمہارے درمیان محبت اور رحمت رکھ دی۔<cite>سورۃ الروم، ۳۰:۲۱</cite>"
+             data-en="“And among His signs is that He created for you mates from among yourselves, that you may find tranquillity in them; and He placed between you affection and mercy.”<cite>Surah Ar-Rum · 30:21</cite>"
+             style="transition-delay:0.16s;">
+            “And among His signs is that He created for you mates from among yourselves, that you may find tranquillity in them; and He placed between you affection and mercy.”
+            <cite>Surah Ar-Rum · 30:21</cite>
+          </p>
+          <div class="fams stag" style="transition-delay:0.24s;">
+            <div class="fam"><b data-ur="عباسی" data-en="Abbasi">Abbasi</b><span data-ur="خاندان" data-en="Family">Family</span></div>
+            <div class="famrule"></div>
+            <div class="fam"><b data-ur="کیانی" data-en="Kiyani">Kiyani</b><span data-ur="خاندان" data-en="Family">Family</span></div>
+          </div>
+          <p class="lede stag"
+             data-ur="پہاڑ، جھیل اور آپ سب — بس اِتنی سی خواہش ہے۔ آ جائیے۔"
+             data-en="The mountains, the lake, and all of you. That is the whole wish. Please come."
+             style="transition-delay:0.32s;">
+            The mountains, the lake, and all of you. That is the whole wish. Please come.
+          </p>
+          <div class="cdRow stag" style="transition-delay:0.4s;">
+            <div class="cdCell"><b id="cdD">00</b><span data-ur="دن" data-en="Days">Days</span></div>
+            <div class="cdSep"></div>
+            <div class="cdCell"><b id="cdH">00</b><span data-ur="گھنٹے" data-en="Hours">Hours</span></div>
+            <div class="cdSep"></div>
+            <div class="cdCell"><b id="cdM">00</b><span data-ur="منٹ" data-en="Minutes">Minutes</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCRATCH TO REVEAL -->
+      <section class="sec">
+        <div class="inner rv">
+          <div class="revNote stag" data-ur="جاری رکھنے کے لیے تینوں دائرے کھرچیں" data-en="Scratch all three circles to continue" style="transition-delay:0s;">Scratch all three circles to continue</div>
+          <h2 class="t stag" data-ur="تاریخ" data-en="Reveal" style="transition-delay:0.08s;">Reveal</h2>
+          <p class="lede stag" data-ur="تاریخ جاننے کے لیے کھرچیں" data-en="Scratch to discover the date" style="transition-delay:0.16s;">Scratch to discover the date</p>
+          <div class="discs stag" id="discs" style="transition-delay:0.24s;">
+            <div class="disc"><b>12</b><canvas width="84" height="84"></canvas></div>
+            <div class="disc"><b>Jun</b><canvas width="84" height="84"></canvas></div>
+            <div class="disc"><b>2027</b><canvas width="84" height="84"></canvas></div>
+          </div>
+          <div class="revDone" id="revDone" data-ur="ہماری شادی ہو رہی ہے!" data-en="We’re getting married!">We’re getting married!</div>
+        </div>
+      </section>
+
+      <!-- THE DETAILS -->
+      <section class="sec secCloth">
+        <div class="cloth clDetails">
+          <div class="inner rv">
+            <h2 class="t stag" data-ur="تفصیل" data-en="The Details" style="transition-delay:0s;">The Details</h2>
+            <div class="stag" style="transition-delay:0.1s;">
+              <div class="stz"><h3>Mehndi</h3><div class="vn">Chinar Bagh<em>11 June 2027</em><em>7:00 PM</em></div></div>
+              <div class="stz"><h3>Baraat &amp; Nikah</h3><div class="vn">Banjosa Lake Lawn<em>12 June 2027</em><em>5:00 PM</em></div></div>
+              <div class="stz"><h3>Walima</h3><div class="vn">Toli Peer Terrace<em>13 June 2027</em><em>8:00 PM</em></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- THE CELEBRATIONS -->
+      <section class="sec">
+        <div class="inner rv">
+          <div class="eyebrow stag" data-ur="کہاں اور کب" data-en="Where and when" style="transition-delay:0s;">Where and when</div>
+          <h2 class="t stag" data-ur="تقریبات" data-en="The Celebrations" style="transition-delay:0.08s;">The Celebrations</h2>
+          <div class="evGrid stag" id="evGrid" style="transition-delay:0.16s;">
+
+            <div class="ev">
+              <div class="kind">The first evening</div>
+              <h3>Mehndi</h3>
+              <div class="vn">Chinar Bagh</div>
+              <div class="vn sm">Rawalakot, Azad Kashmir</div>
+              <div class="hair"></div>
+              <div class="dt">11 June 2027 · Friday</div>
+              <div class="hr">7:00 PM</div>
+              <div class="vn sm" style="margin-top:12px;">Lanterns in the chinar trees, the dholak, and nobody sitting down after nine.</div>
+              <div class="btnrow">
+                <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rawalakot+Azad+Kashmir">View on maps</a>
+                <span class="calwrap">
+                  <button class="btn caltoggle" type="button">Add to calendar</button>
+                  <div class="calpop">
+                    <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mehndi%20%E2%80%94%20Bilal%20%26%20Mahrukh&dates=20270611T140000Z/20270611T190000Z&location=Chinar%20Bagh%2C%20Rawalakot%2C%20Azad%20Kashmir&details=With%20love%20%E2%80%94%20Bilal%20%26%20Mahrukh">Google Calendar</a>
+                    <a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FInvite%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A20270611T140000Z%40invite%0D%0ADTSTART%3A20270611T140000Z%0D%0ADTEND%3A20270611T190000Z%0D%0ASUMMARY%3AMehndi%20%E2%80%94%20Bilal%20%26%20Mahrukh%0D%0ALOCATION%3AChinar%20Bagh%2C%20Rawalakot%2C%20Azad%20Kashmir%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR" download="Mehndi-Bilal-Mahrukh.ics">Apple / iPhone</a>
+                  </div>
+                </span>
+              </div>
+            </div>
+
+            <div class="ev">
+              <div class="kind">The wedding day</div>
+              <h3>Baraat &amp; Nikah</h3>
+              <div class="vn">Banjosa Lake Lawn</div>
+              <div class="vn sm">Banjosa, Rawalakot</div>
+              <div class="hair"></div>
+              <div class="dt">12 June 2027 · Saturday</div>
+              <div class="hr">5:00 PM</div>
+              <div class="vn sm" style="margin-top:12px;">The nikah is read by the water, at the hour the light goes gold on the far ridge.</div>
+              <div class="pardah">Separate seating for ladies &amp; gents</div>
+              <div class="btnrow">
+                <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Banjosa+Lake+Rawalakot">View on maps</a>
+                <span class="calwrap">
+                  <button class="btn caltoggle" type="button">Add to calendar</button>
+                  <div class="calpop">
+                    <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Baraat%20%26%20Nikah%20%E2%80%94%20Bilal%20%26%20Mahrukh&dates=20270612T120000Z/20270612T180000Z&location=Banjosa%20Lake%20Lawn%2C%20Rawalakot%2C%20Azad%20Kashmir&details=With%20love%20%E2%80%94%20Bilal%20%26%20Mahrukh">Google Calendar</a>
+                    <a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FInvite%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A20270612T120000Z%40invite%0D%0ADTSTART%3A20270612T120000Z%0D%0ADTEND%3A20270612T180000Z%0D%0ASUMMARY%3ABaraat%20%26%20Nikah%20%E2%80%94%20Bilal%20%26%20Mahrukh%0D%0ALOCATION%3ABanjosa%20Lake%20Lawn%2C%20Rawalakot%2C%20Azad%20Kashmir%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR" download="Baraat-Nikah-Bilal-Mahrukh.ics">Apple / iPhone</a>
+                  </div>
+                </span>
+              </div>
+            </div>
+
+            <div class="ev">
+              <div class="kind">The last evening</div>
+              <h3>Walima</h3>
+              <div class="vn">Toli Peer Terrace</div>
+              <div class="vn sm">Above Rawalakot</div>
+              <div class="hair"></div>
+              <div class="dt">13 June 2027 · Sunday</div>
+              <div class="hr">8:00 PM</div>
+              <div class="vn sm" style="margin-top:12px;">A quieter evening up on the meadow — dinner, and time to actually sit with everyone.</div>
+              <div class="btnrow">
+                <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Toli+Peer+Rawalakot">View on maps</a>
+                <span class="calwrap">
+                  <button class="btn caltoggle" type="button">Add to calendar</button>
+                  <div class="calpop">
+                    <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walima%20%E2%80%94%20Bilal%20%26%20Mahrukh&dates=20270613T150000Z/20270613T200000Z&location=Toli%20Peer%2C%20Rawalakot%2C%20Azad%20Kashmir&details=With%20love%20%E2%80%94%20Bilal%20%26%20Mahrukh">Google Calendar</a>
+                    <a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FInvite%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A20270613T150000Z%40invite%0D%0ADTSTART%3A20270613T150000Z%0D%0ADTEND%3A20270613T200000Z%0D%0ASUMMARY%3AWalima%20%E2%80%94%20Bilal%20%26%20Mahrukh%0D%0ALOCATION%3AToli%20Peer%2C%20Rawalakot%2C%20Azad%20Kashmir%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR" download="Walima-Bilal-Mahrukh.ics">Apple / iPhone</a>
+                  </div>
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- DRESS CODE -->
+      <section class="sec secCloth">
+        <div class="cloth clAttire">
+          <div class="inner rv">
+            <h2 class="t stag" data-ur="لباس" data-en="Dress Code" style="transition-delay:0s;">Dress Code</h2>
+            <div class="dcHead stag" style="transition-delay:0.1s; margin-top:16px;">
+              <div class="on" data-ur="باغیچے کا فارمل لباس" data-en="Garden Formal">Garden Formal</div>
+              <div class="rule" aria-hidden="true"></div>
+              <div class="note"
+                   data-ur="ہلکے، جھیل جیسے رنگ<br>شامیں ٹھنڈی ہوتی ہیں، شال ساتھ رکھیے<br>سفید سے گریز کیجیے گا"
+                   data-en="Soft lake tones<br>Evenings turn cold — bring a shawl<br>Please avoid white">
+                Soft lake tones<br>Evenings turn cold — bring a shawl<br>Please avoid white
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dcGrid">
+          <div class="dc">
+            <h3>Mehndi</h3>
+            <div class="on">11 June</div>
+            <div class="wear">Marigold, mustard and green</div>
+            <div class="sw"><i style="background:#E0A93C"></i><i style="background:#7D8B6E"></i><i style="background:#F3EEE4"></i></div>
+          </div>
+          <div class="dc">
+            <h3>Baraat &amp; Nikah</h3>
+            <div class="on">12 June</div>
+            <div class="wear">Formal eastern · ivory and lake blue</div>
+            <div class="sw"><i style="background:#8FAFC4"></i><i style="background:#F3EEE4"></i><i style="background:#222E24"></i></div>
+          </div>
+          <div class="dc">
+            <h3>Walima</h3>
+            <div class="on">13 June</div>
+            <div class="wear">Formal · sherwani or a dark suit</div>
+            <div class="sw"><i style="background:#2C3B31"></i><i style="background:#BFB6A6"></i><i style="background:#F3EEE4"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHERE TO STAY -->
+      <section class="sec">
+        <div class="inner rv">
+          <h2 class="t stag" data-ur="قیام" data-en="Where to Stay" style="transition-delay:0s;">Where to Stay</h2>
+          <p class="lede stag"
+             data-ur="جھیل کے کنارے کمرے ہم نے پہلے سے رکھوا لیے ہیں۔ بکنگ کے لیے بس اِتنا بتا دیجیے کہ آپ عباسی۔کیانی شادی میں آ رہے ہیں۔"
+             data-en="We have held a block of rooms by the lake. To book, you only need to say you are with the Abbasi–Kiyani wedding."
+             style="transition-delay:0.1s;">
+            We have held a block of rooms by the lake. To book, you only need to say you are with the Abbasi–Kiyani wedding.
+          </p>
+          <div class="hotelName stag" data-ur="چنار ویو ہوٹل" data-en="Chinar View Hotel" style="transition-delay:0.2s;">Chinar View Hotel</div>
+          <div class="hotelWhere stag" data-ur="بنجوسہ جھیل، راولاکوٹ" data-en="Banjosa Lake · Rawalakot" style="transition-delay:0.26s;">Banjosa Lake · Rawalakot</div>
+          <div class="stayMail stag" style="transition-delay:0.32s;">+92 300 123 4567</div>
+          <a class="btn stag" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Banjosa+Lake+Rawalakot" data-ur="میپ پر دیکھیں" data-en="View on maps" style="transition-delay:0.38s;">View on maps</a>
+        </div>
+      </section>
+
+      <!-- TRAVEL -->
+      <section class="sec secCloth">
+        <div class="cloth clTravel">
+          <div class="inner rv">
+            <h2 class="t stag" data-ur="سفر" data-en="The Journey Up" style="transition-delay:0s;">The Journey Up</h2>
+            <div class="legs stag" style="transition-delay:0.1s;">
+              <div class="leg">
+                <h3 data-ur="کوچ کا انتظام" data-en="Coaches">Coaches</h3>
+                <div class="w" data-ur="۱۰ جون، صبح نو بجے، ایف ۹ پارک اسلام آباد سے<em>سیٹ رکھوانے کے لیے بتا دیجیے گا</em>" data-en="From F-9 Park, Islamabad · 10 June, 9 AM<em>Tell us and we will keep you a seat</em>">
+                  From F-9 Park, Islamabad · 10 June, 9 AM<em>Tell us and we will keep you a seat</em>
+                </div>
+              </div>
+              <div class="leg">
+                <h3 data-ur="استقبال" data-en="Someone will meet you">Someone will meet you</h3>
+                <div class="w" data-ur="کوہالہ پر، اور اوپر پہنچنے پر بھی<em>راستے میں چائے کے لیے رکیں گے</em>" data-en="At Kohala, and again at the top<em>We stop for chai on the way</em>">
+                  At Kohala, and again at the top<em>We stop for chai on the way</em>
+                </div>
+              </div>
+              <div class="leg">
+                <h3 data-ur="پہنچنے کے بعد" data-en="Once you are here">Once you are here</h3>
+                <div class="w" data-ur="سب کچھ ہوٹل سے دس منٹ کے فاصلے پر<em>جھیل پر کشتیاں صبح سے چلتی ہیں</em>" data-en="Everything is ten minutes from the hotel<em>Boats on the lake from morning</em>">
+                  Everything is ten minutes from the hotel<em>Boats on the lake from morning</em>
+                </div>
+              </div>
+            </div>
+            <a class="btn stag" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Banjosa+Lake+Rawalakot" data-ur="میپ پر دیکھیں" data-en="View on maps" style="transition-delay:0.2s;">View on maps</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RSVP -->
+      <section class="sec" id="rsvpCard">
+        <div class="inner rv">
+          <h2 class="t stag" data-ur="جواب دیجیے" data-en="Rsvp" style="transition-delay:0s;">Rsvp</h2>
+          <p class="lede stag"
+             data-ur="۱۵ اپریل تک بتا دیجیے گا — پہاڑ پر کمرے جلدی بھر جاتے ہیں۔"
+             data-en="Please tell us by 15 April. Rooms on the mountain fill up early."
+             style="transition-delay:0.08s;">
+            Please tell us by 15 April. Rooms on the mountain fill up early.
+          </p>
+          <div class="rsvpBox stag" id="rsvpBox" style="transition-delay:0.16s;">
+            <form id="rsvpForm" novalidate>
+              <div class="fld">
+                <label data-ur="آپ کا نام" data-en="Full name">Full name</label>
+                <input type="text" name="name" required placeholder="Your name" data-ur-ph="اپنا نام لکھیے" data-en-ph="Your name" />
+              </div>
+
+              <div class="evBlk" data-ev="mehndi">
+                <div class="en">Mehndi</div>
+                <label class="opt"><input type="radio" name="att_mehndi" value="yes" checked /><span>Yes, I’ll be there</span></label>
+                <label class="opt"><input type="radio" name="att_mehndi" value="no" /><span>Sorry, I can’t make it</span></label>
+                <div class="cnt"><label>Guests</label><button type="button" data-step="-1">−</button><output>2</output><button type="button" data-step="1">+</button><input type="hidden" name="guests_mehndi" value="2" /></div>
+              </div>
+
+              <div class="evBlk" data-ev="baraat">
+                <div class="en">Baraat &amp; Nikah</div>
+                <label class="opt"><input type="radio" name="att_baraat" value="yes" checked /><span>Yes, I’ll be there</span></label>
+                <label class="opt"><input type="radio" name="att_baraat" value="no" /><span>Sorry, I can’t make it</span></label>
+                <div class="cnt"><label>Guests</label><button type="button" data-step="-1">−</button><output>2</output><button type="button" data-step="1">+</button><input type="hidden" name="guests_baraat" value="2" /></div>
+              </div>
+
+              <div class="evBlk" data-ev="walima">
+                <div class="en">Walima</div>
+                <label class="opt"><input type="radio" name="att_walima" value="yes" checked /><span>Yes, I’ll be there</span></label>
+                <label class="opt"><input type="radio" name="att_walima" value="no" /><span>Sorry, I can’t make it</span></label>
+                <div class="cnt"><label>Guests</label><button type="button" data-step="-1">−</button><output>2</output><button type="button" data-step="1">+</button><input type="hidden" name="guests_walima" value="2" /></div>
+              </div>
+
+              <div class="fld" style="margin-top:18px;">
+                <label data-ur="کوئی پیغام؟ (اختیاری)" data-en="Message for the couple">Message for the couple</label>
+                <textarea name="message" placeholder="Share your wishes or a message…" data-ur-ph="اپنی دعائیں یا کوئی پیغام لکھیے…" data-en-ph="Share your wishes or a message…"></textarea>
+              </div>
+              <button class="send" type="submit" data-ur="جواب بھیج دیں" data-en="Send RSVP">Send RSVP</button>
+            </form>
+
+            <div class="thanks">
+              <h3 id="doneTitle">Thank you</h3>
+              <p id="doneMsg">Your presence is the best gift we could receive.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <section class="foot" id="foot">
+        <h2>
+          <span data-ur="بلال" data-en="Bilal">Bilal</span>
+          <span data-ur="اور" data-en="&amp;">&amp;</span>
+          <span data-ur="ماہ رخ" data-en="Mahrukh">Mahrukh</span>
+        </h2>
+        <div class="fd" data-ur="۱۲ جون ۲۰۲۷" data-en="The 12th of June 2027">The 12th of June 2027</div>
+        <p class="footDua"
+           data-ur="آپ کی شرکت بھی چاہیے اور دعائیں بھی۔"
+           data-en="We ask for the pleasure of your company, and for your prayers.">
+          We ask for the pleasure of your company, and for your prayers.
+        </p>
+        <div class="made">Made with love · <a href="#">Bilal &amp; Mahrukh</a></div>
+      </section>
+
+    </main>
+  </div>
+  <script src="script.js"></script>
+  </body>
+</html>
