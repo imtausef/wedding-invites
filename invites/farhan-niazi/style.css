@@ -279,6 +279,33 @@ section.sec.secFam:before {
     left: -48px;
     width: 184px;
     height: 171px;
+    position: absolute;
+    content: '';
+}
+section.sec.secCloth:before{
+      background-image: url(assets/roses-tl.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    top: -26px;
+    left: -48px;
+    width: 184px;
+    height: 171px;
+    position: absolute;
+    content: '';
+      z-index: 1;
+}
+ev:before {
+    background-image: url(assets/roses-tl.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    top: -26px;
+    left: -27px;
+    width: 150px;
+    height: 140px;
+    position: absolute;
+    content: '';
 }
     .sec {
       padding: 64px 26px;
