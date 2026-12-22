@@ -10,8 +10,8 @@ A curated portfolio of mobile-first, bilingual (English & Urdu) interactive wedd
 
 | Theme | Category | Highlights | Live Preview |
 | :--- | :--- | :--- | :--- |
-| **Bellagio** | Wedding · Multi-Event | Curtain entrance, hero background video, EN/UR toggle, gold-foil scratch discs, calendar sync, RSVP steppers | [Preview Bellagio](https://imtausef.github.io/wedding-invites/bellagio/) |
-| **Aangan** | Wedding · Traditional | Knock-to-enter courtyard door reveal, maroon & gold styling, multi-day Mehndi, Barat & Walima itinerary | [Preview Aangan](https://imtausef.github.io/wedding-invites/aangan/) |
+| **Bellagio** | Wedding · Multi-Event | Curtain entrance, hero background video, EN/UR toggle, gold-foil scratch discs, calendar sync, RSVP steppers | [Preview Bellagio](https://imtausef.github.io/wedding-invites/templates/bellagio/) |
+| **Aangan** | Wedding · Traditional | Knock-to-enter courtyard door reveal, maroon & gold styling, multi-day Mehndi, Barat & Walima itinerary | [Preview Aangan](https://imtausef.github.io/wedding-invites/templates/aangan/) |
 | **Soirée** | Walima · Reception | Minimalist charcoal & champagne reception layout, dress code swatches, venue map | *Coming Soon* |
 | **Celebration** | Birthday · Party | Warm amber theme with interactive confetti reveal and quick RSVP | *Coming Soon* |
 | **Dastarkhwan** | Dawat · Family Gathering | Clean dinner hosting invite with menu highlights and location pin | *Coming Soon* |
