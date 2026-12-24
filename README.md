@@ -34,7 +34,7 @@ Want one of these designs customized with **your names, event dates, venues, pho
 ### How to Book & Contact Me
 Reach out through any of the options below with your **selected theme name**, **event date(s)**, and **number of events**:
 
-- **WhatsApp:** [+92 313 7818576](https://wa.me/923XXXXXXXXX?text=Hi%20Tauseef%2C%20I%27m%20interested%20in%20a%20custom%20digital%20wedding%20invitation!) *(Fastest response)*
+- **WhatsApp:** [+92 313 7818576](https://wa.me/923137818576?text=Hi%20Tauseef%2C%20I%27m%20interested%20in%20a%20custom%20digital%20wedding%20invitation!) *(Fastest response)*
 - **Email:** [mtauseef.fsd@gmail.com](mailto:mtauseef.fsd@gmail.com?subject=Custom%20Digital%20Invitation%20Inquiry)
 - **Fiverr:** [Order securely on Fiverr](https://www.fiverr.com/m_tauseef)
 - **Instagram:** [@yourhandle](https://instagram.com/imtausef)
