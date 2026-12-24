@@ -16,8 +16,22 @@ const heroVid = document.getElementById("heroVid");
 const bgMusic = document.getElementById("bgMusic");
 const audioToggle = document.getElementById("audioToggle");
 
-if (bgMusic) {
-  bgMusic.volume = 0.55; // comfortable background level (0.0 to 1.0)
+// Add your 3 MP3 file paths here
+const playlist = [
+  "assets/song1.mp3",
+  "assets/song2.mp3",
+  "assets/song3.mp3"
+];
+
+if (bgMusic && playlist.length > 0) {
+  // Cycle to the next song on each visit (0 -> 1 -> 2 -> 0...)
+  const lastIndex = parseInt(localStorage.getItem("weddingSongIndex"), 10);
+  //const nextIndex = Number.isNaN(lastIndex) ? 0 : (lastIndex + 1) % playlist.length;
+    const nextIndex = Math.floor(Math.random() * playlist.length);
+  localStorage.setItem("weddingSongIndex", String(nextIndex));
+
+  bgMusic.src = playlist[nextIndex];
+  bgMusic.volume = 0.55; // background level (0.0 to 1.0)
 }
 
 function updateAudioButton() {
@@ -44,7 +58,6 @@ if (tapOpen) {
           }
         })
         .catch(() => {
-          // If playback was blocked or file missing, still show the button in paused state
           if (audioToggle) {
             audioToggle.hidden = false;
             updateAudioButton();
@@ -70,6 +83,7 @@ if (audioToggle && bgMusic) {
     updateAudioButton();
   });
 }
+
 
     // 2. Live Countdown (Mehndi: Jan 28, 2027 20:00 PKT)
     const targetTime = new Date("2027-01-28T20:00:00+05:00").getTime();
