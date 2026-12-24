@@ -1,5 +1,5 @@
 // 1. Entrance Curtain Reveal + Hero Video Autoplay Trigger
-    const entrance = document.getElementById("entrance");
+    /*const entrance = document.getElementById("entrance");
     const tapOpen = document.getElementById("tapOpen");
     const heroVid = document.getElementById("heroVid");
 
@@ -9,7 +9,67 @@
       }
       entrance.classList.add("opening");
       setTimeout(() => entrance.classList.add("opened"), 1150);
-    });
+    });*/
+const entrance = document.getElementById("entrance");
+const tapOpen = document.getElementById("tapOpen");
+const heroVid = document.getElementById("heroVid");
+const bgMusic = document.getElementById("bgMusic");
+const audioToggle = document.getElementById("audioToggle");
+
+if (bgMusic) {
+  bgMusic.volume = 0.55; // comfortable background level (0.0 to 1.0)
+}
+
+function updateAudioButton() {
+  if (!bgMusic || !audioToggle) return;
+  const isPaused = bgMusic.paused || bgMusic.muted;
+  audioToggle.classList.toggle("paused", isPaused);
+  audioToggle.setAttribute("aria-label", isPaused ? "Play music" : "Pause music");
+}
+
+if (tapOpen) {
+  tapOpen.addEventListener("click", () => {
+    if (heroVid) {
+      heroVid.play().catch(() => {});
+    }
+
+    if (bgMusic) {
+      bgMusic.muted = false;
+      bgMusic
+        .play()
+        .then(() => {
+          if (audioToggle) {
+            audioToggle.hidden = false;
+            updateAudioButton();
+          }
+        })
+        .catch(() => {
+          // If playback was blocked or file missing, still show the button in paused state
+          if (audioToggle) {
+            audioToggle.hidden = false;
+            updateAudioButton();
+          }
+        });
+    }
+
+    if (entrance) {
+      entrance.classList.add("opening");
+      setTimeout(() => entrance.classList.add("opened"), 1150);
+    }
+  });
+}
+
+if (audioToggle && bgMusic) {
+  audioToggle.addEventListener("click", () => {
+    if (bgMusic.paused || bgMusic.muted) {
+      bgMusic.muted = false;
+      bgMusic.play().catch(() => {});
+    } else {
+      bgMusic.pause();
+    }
+    updateAudioButton();
+  });
+}
 
     // 2. Live Countdown (Mehndi: Jan 28, 2027 20:00 PKT)
     const targetTime = new Date("2027-01-28T20:00:00+05:00").getTime();
