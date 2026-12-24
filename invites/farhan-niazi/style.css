@@ -80,6 +80,55 @@
       .lang-toggle { right: 14px; }
     }
 
+/* Floating Audio Toggle (Bottom-Left) */
+.audio-toggle {
+  position: fixed;
+  bottom: 18px;
+  left: calc(50% - 204px);
+  z-index: 60;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(184, 149, 82, 0.55);
+  background: rgba(34, 48, 39, 0.88);
+  color: var(--gold-light);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease, background 0.2s ease, opacity 0.3s ease;
+}
+
+.audio-toggle[hidden] {
+  display: none;
+}
+
+.audio-toggle:hover {
+  transform: translateY(-1px);
+  background: var(--bg-cloth);
+}
+
+.audio-toggle .icon-off {
+  display: none;
+}
+
+.audio-toggle.paused .icon-on {
+  display: none;
+}
+
+.audio-toggle.paused .icon-off {
+  display: block;
+}
+
+@media (max-width: 460px) {
+  .audio-toggle {
+    left: 14px;
+    bottom: 16px;
+  }
+}
+
     /* ---------------- ENTRANCE CURTAIN OVERLAY ---------------- */
     .entrance {
       position: fixed;
